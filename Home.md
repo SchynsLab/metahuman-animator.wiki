@@ -27,5 +27,5 @@ Once a MetaHuman has been configured as desired, i.e., with the desired pose and
 
 This conceptual workflow omitted a lot of details, so please find more information on the other pages of this wiki:
 
-- [Creating MetaHumans using MetaHuman Creator](MetaHuman\ Creator)
+- [Creating MetaHumans using MetaHuman Creator](MetaHuman_Creator)
 - [Creating MetaHumans from 3D data](3D-to-MetaHuman)
