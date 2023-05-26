@@ -1,1 +1,1 @@
-Welcome to the metahuman-animator wiki! 
+Welcome to the `metahuman-animator` wiki! The `metahuman-animator` project is a proof-of-concept to leverage Unreal and the MetaHuman framework to render face/body stimuli for psychophysics research. This wiki outlines the progress made on this endeavour. 
