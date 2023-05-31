@@ -29,3 +29,4 @@ This conceptual workflow omitted a lot of details, so please find more informati
 
 - [Creating MetaHumans using MetaHuman Creator](MetaHuman-Creator)
 - [Creating MetaHumans from 3D data](3D-to-MetaHuman)
+- [Creating a 3D face from video](Video-to-3D)
