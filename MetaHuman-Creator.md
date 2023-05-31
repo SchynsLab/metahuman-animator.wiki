@@ -4,4 +4,4 @@ In the MHC app, you can create new (or edit existing) MetaHumans, which you can 
 
 Also note that you can only change the static attributes of your MetaHuman; although you can preview some preset movements (e.g., "face ROM", "body ROM", etc.), you can only endow your MetaHuman with specific movements in Unreal Engine.
 
-MHC is not the only way to create MetaHumans; in fact, you can create MetaHumans from your own 3D face meshes using the Mesh-to-MetaHuman plugin, as described [here](mesh-to-metahuman).
+MHC is not the only way to create MetaHumans; in fact, you can create MetaHumans from your own 3D face meshes using the Mesh-to-MetaHuman plugin, as described [here](3D-to-MetaHuman).
