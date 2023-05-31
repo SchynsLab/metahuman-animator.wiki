@@ -2,5 +2,4 @@ The easiest way to create MetaHumans from scratch is [MetaHuman Creator](https:/
 
 In the MHC app, you can create new (or edit existing) MetaHumans, which you can later download and use in Unreal Engine. You can only create a new MetaHuman from an existing "template" MetaHuman. After selecting a template, you can change its static face or body attributes, like skin texture, hairstyle, and clothes. Note that (unlike the GFG), most of these attributes are not parametric in the sense that they cannot take on continuous values; instead, they are often categorical (e.g., you have seven different shoe types to choose from).
 
-https://docs.metahuman.unrealengine.com/en-US/metahuman-creator-overview/ 
-MetaHuman Creator is a web application for which you need to request early access 
+Also note that you can only change the static attributes of your MetaHuman; although you can preview some preset movements (e.g., "face ROM", "body ROM", etc.), you can only endow your MetaHuman with specific movements in Unreal Engine.
